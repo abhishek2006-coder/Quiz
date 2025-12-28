@@ -1,0 +1,91 @@
+/* ===== COMMON RESET ===== */
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== PAGE BACKGROUND ===== */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #e3f2fd, #ffffff);
+    min-height: 100vh;
+}
+
+/* ===== QUIZ CONTAINER ===== */
+.quiz-box {
+    width: 60%;
+    max-width: 700px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.2);
+}
+
+/* ===== QUIZ TITLE ===== */
+.quiz-box h2 {
+    text-align: center;
+    color: #1a237e;
+    margin-bottom: 15px;
+}
+
+/* ===== TIMER ===== */
+.timer {
+    text-align: right;
+    font-weight: bold;
+    color: #d32f2f;
+    margin-bottom: 10px;
+}
+
+/* ===== QUESTION ===== */
+.question {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* ===== OPTIONS ===== */
+.options label {
+    display: block;
+    background: #f5f5f5;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 1px solid #ddd;
+}
+
+.options input[type="radio"] {
+    margin-right: 8px;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #1a237e;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d1545;
+}
+
+/* ===== RESULT BOX ===== */
+.result {
+    text-align: center;
+    font-size: 20px;
+    color: green;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .quiz-box {
+        width: 90%;
+    }
+}
